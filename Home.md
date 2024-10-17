@@ -2,7 +2,7 @@
 
 
 
-_**Team LavenderPhanHani's History**_
+_**Team 신나리셔스's History**_
 
 </div>
 <br>

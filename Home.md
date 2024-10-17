@@ -10,10 +10,10 @@ _**Team 신나리셔스's History**_
 ## 👌 Rules
 > 아래 규칙을 기본으로 하되 의견이 있다면 자유롭게 이야기합시다!
 
-- [☝️ 코딩 컨벤션](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-M6-LavenderPhanHani/wiki/%E2%98%9D%EF%B8%8F-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [📝 네이밍 컨벤션](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/wiki/📝-네이밍-컨벤션)
-- [🔀 깃 컨벤션](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/wiki/🔀-깃-컨벤션)
-- [🗂 폴더 구조](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker/wiki/🗂-폴더-구조)
+- [☝️ 코딩 컨벤션](https://github.com/DeveloperAcademy-POSTECH/2024-MacC-M05-SinNaReeSieous/wiki/☝%EF%B8%8F-코딩-컨벤션)
+- [📝 네이밍 컨벤션](https://github.com/DeveloperAcademy-POSTECH/2024-MacC-M05-SinNaReeSieous/wiki/📝-네이밍-컨벤션)
+- [🔀 깃 컨벤션](https://github.com/DeveloperAcademy-POSTECH/2024-MacC-M05-SinNaReeSieous/wiki/🔀-깃-컨벤션)
+- [🗂 폴더 구조](https://github.com/DeveloperAcademy-POSTECH/2024-MacC-M05-SinNaReeSieous/wiki/🗂-폴더-구조)
 <br>
 
 ## 📚 데일리 스크럼 & 회고
